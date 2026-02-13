@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Valentine's Day ❤️</title>
+
+<style>
+body{
+    margin:0;
+    padding:0;
+    background: linear-gradient(135deg,#f8cdda,#fbc2eb);
+    font-family: 'Segoe UI', sans-serif;
+    text-align:center;
+    color:#6a1b4d;
+    overflow-x:hidden;
+}
+
+.container{
+    padding:60px 20px;
+}
+
+.valentine{
+    font-size:20px;
+    letter-spacing:2px;
+    margin-bottom:10px;
+    opacity:0.8;
+}
+
+h1{
+    font-size:42px;
+    margin-bottom:30px;
+}
+
+.message{
+    max-width:650px;
+    margin:auto;
+    font-size:19px;
+    line-height:2;
+    background: rgba(255,255,255,0.4);
+    padding:30px;
+    border-radius:20px;
+    backdrop-filter: blur(8px);
+}
+
+button{
+    margin-top:35px;
+    padding:14px 28px;
+    font-size:18px;
+    border:none;
+    border-radius:25px;
+    background:#ffffff;
+    color:#c2185b;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.heart{
+    position:fixed;
+    bottom:-20px;
+    color:#ffffff;
+    opacity:0.6;
+    animation:floatUp linear infinite;
+}
+
+@keyframes floatUp{
+    to{
+        transform:translateY(-110vh);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="valentine">Happy Valentine's Day ❤️</div>
+<h1>إلى جومانا 🤍</h1>
+
+<div class="message">
+جومانا…  
+من أول لحظة دخلتي حياتي وأنا حسيت إن الدنيا بقت أهدى وأجمل.  
+وجودك مش بس بيغير يومي… ده بيغيرني أنا شخصيًا للأحسن.  
+
+بحب طريقتك، ضحكتك، كلامك، وحتى زعلك.  
+بحب إنك أقرب حد لقلبي، وإنك الشخص اللي بحكي له كل حاجة من غير خوف.  
+
+إنتي مش مجرد حبيبتي…  
+إنتي راحتي، أماني، وحلمي اللي بدعي ربنا يفضّل معايا طول العمر.  
+
+لو كان الحب كلمة، فأنتي معناها.  
+ولو كان الأمان إحساس، فأنتي مصدره.  
+
+وعد مني إني أفضّل جنبك، أساندك، وأختارك كل يوم من غير تردد.  
+
+بحبك يا جومانا ❤️  
+وهفضل أحبك أكتر كل يوم.
+</div>
+
+<button onclick="showLove()">اضغطي هنا</button>
+
+</div>
+
+<script>
+function showLove(){
+    alert("وأنا اخترتك دايمًا 🤍");
+}
+
+function createHeart(){
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="🤍";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.animationDuration=(Math.random()*6+4)+"s";
+    heart.style.fontSize=(Math.random()*15+15)+"px";
+    document.body.appendChild(heart);
+    setTimeout(()=>{heart.remove();},10000);
+}
+
+setInterval(createHeart,1200);
+</script>
+
+</body>
+</html>
